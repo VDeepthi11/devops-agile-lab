@@ -13,5 +13,12 @@ jobs:
       - name: Checkout Code
         uses: actions/checkout@v4
 
-      - name: Run CI
+      - name: Run a one-line script
         run: echo "Build and Test Successful"
+
+      - name: Run a multi-line script
+        run: |
+          echo "Starting CI process"
+          echo "Building the project"
+          echo "Running tests"
+          echo "CI process completed successfully"
